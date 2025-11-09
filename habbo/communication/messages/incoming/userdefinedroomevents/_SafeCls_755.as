@@ -1,0 +1,30 @@
+package com.sulake.habbo.communication.messages.incoming.userdefinedroomevents
+{
+   import com.sulake.core.communication.messages.IMessageEvent;
+   import com.sulake.core.communication.messages.MessageEvent;
+   import com.sulake.habbo.communication.messages.parser.userdefinedroomevents._SafeCls_1389;
+   
+   [SecureSWF(rename="true")]
+   public class _SafeCls_755 extends MessageEvent implements IMessageEvent
+   {
+      
+      public function _SafeCls_755(param1:Function)
+      {
+         super(param1,_SafeCls_1389);
+      }
+      
+      public function getParser() : _SafeCls_1389
+      {
+         return this._SafeStr_2127 as _SafeCls_1389;
+      }
+   }
+}
+
+
+/** 
+ * WARNING: The original code has obfuscated identifiers.
+ * List of replacements follows:
+ * @identifier _SafeCls_755 = "_-Mw"
+ * @identifier _SafeCls_1389 = "_-t1Y"
+ * @identifier _SafeStr_2127 = "_-G1C"
+ */

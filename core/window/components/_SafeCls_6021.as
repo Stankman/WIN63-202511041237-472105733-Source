@@ -1,0 +1,22 @@
+package com.sulake.core.window.components
+{
+   import com.sulake.core.runtime._SafeCls_47;
+   
+   public interface _SafeCls_6021 extends _SafeCls_47
+   {
+      
+      function get focused() : Boolean;
+      
+      function focus() : Boolean;
+      
+      function unfocus() : Boolean;
+   }
+}
+
+
+/** 
+ * WARNING: The original code has obfuscated identifiers.
+ * List of replacements follows:
+ * @identifier _SafeCls_47 = "_-cU"
+ * @identifier _SafeCls_6021 = "_-11X"
+ */

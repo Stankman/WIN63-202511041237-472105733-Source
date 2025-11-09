@@ -1,0 +1,35 @@
+package com.sulake.habbo.communication.messages.outgoing.quest
+{
+   import com.sulake.core.communication.messages.IMessageComposer;
+   
+   [SecureSWF(rename="true")]
+   public class _SafeCls_921 implements IMessageComposer
+   {
+      
+      private var _SafeStr_2158:Array = [];
+      
+      public function _SafeCls_921(param1:int)
+      {
+         super();
+         _SafeStr_2158.push(param1);
+      }
+      
+      public function getMessageArray() : Array
+      {
+         return _SafeStr_2158;
+      }
+      
+      public function dispose() : void
+      {
+         _SafeStr_2158 = null;
+      }
+   }
+}
+
+
+/** 
+ * WARNING: The original code has obfuscated identifiers.
+ * List of replacements follows:
+ * @identifier _SafeCls_921 = "_-K2z"
+ * @identifier _SafeStr_2158 = "_-G1A"
+ */
